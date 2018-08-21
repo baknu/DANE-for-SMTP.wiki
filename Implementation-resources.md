@@ -1,5 +1,5 @@
 ## Documentation
-- Presentation by Viktor Dukhovni at ICANN [slides, PDF](http://imrryr.org/~viktor/ICANN61-viktor.pdf) and [audio, MP3](http://imrryr.org/~viktor/icann61-viktor.mp3)
+- Presentation by Viktor Dukhovni at ICANN ([slides, PDF](http://imrryr.org/~viktor/ICANN61-viktor.pdf) and [audio, MP3](http://imrryr.org/~viktor/icann61-viktor.mp3))
 - [Factsheet "Secure the connections of mail servers" from Dutch NCSC](https://www.ncsc.nl/english/current-topics/factsheets/factsheet-secure-the-connections-of-mail-servers.html)
 
 ## Mistakes
