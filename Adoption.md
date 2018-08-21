@@ -10,7 +10,7 @@
 - [2017-11](https://mail.sys4.de/pipermail/dane-users/2017-November/000424.html): 173,857
 
 ## Government policy and advice
-- European Union: http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1515759784644&uri=CELEX:32017D2288
+- European Union: [Decision of EC on "identification of ICT Technical Specifications for referencing in public procurement"](http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1515759784644&uri=CELEX:32017D2288)
 - Germany: ["BSI TR-03108-1:Secure E-Mail Transport, Requirements for E-Mail Service Providers (EMSP) regarding a secure Transport of E-Mails"](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03108/TR03108-1.pdf)
 - The Netherlands: [Comply-or-explain list with mandatory open standards](https://www.forumstandaardisatie.nl/standaard/starttls-en-dane) and [agreement on implementation date](https://www.forumstandaardisatie.nl/thema/iv-meting-en-afspraken)
 - USA: [Publication on "Trustworthy Email" by NIST](https://www.nist.gov/publications/trustworthy-email)
