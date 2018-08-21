@@ -1,5 +1,9 @@
 ## Authoritative name server support (DANE publication)
-TBD
+### I. Supported:
+- TBD
+
+### II. Requested:
+- TBD
 
 ## Outbound mail server support (DANE verification)
 ### I. Supported:
