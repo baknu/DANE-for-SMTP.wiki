@@ -17,7 +17,7 @@
 - Mail-in-a-Box (uses Postfix): https://github.com/mail-in-a-box/mailinabox/blob/master/security.md 
 - ldns (uses OpenSSL): https://www.nlnetlabs.nl/documentation/ldns/dane_8h.html 
 - MeTA1 (since about August 2016, with OpenSSL 1.1): http://www.meta1.org/ 
-- PowerMTA (since version 5.0): https://twitter.com/Port25Solutions/status/1029770765716123648 )
+- PowerMTA (since version 5.0): https://twitter.com/Port25Solutions/status/1029770765716123648
 
 ### II. Requested:
 
