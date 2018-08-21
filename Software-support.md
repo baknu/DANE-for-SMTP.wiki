@@ -1,4 +1,4 @@
-## Nameserver support (DANE publication)
+## Name server support (DANE publication)
 TBD
 
 ## Outbound mail server support (DANE verification)
