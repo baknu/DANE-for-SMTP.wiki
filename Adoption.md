@@ -9,4 +9,7 @@
 - [2017-12](https://mail.sys4.de/pipermail/dane-users/2018-January/000425.html): 176,079
 - [2017-11](https://mail.sys4.de/pipermail/dane-users/2017-November/000424.html): 173,857
 
-## Government policies
+## Government policy and advice
+- Germany: ["BSI TR-03108-1:Secure E-Mail Transport", Requirements for E-Mail Service Providers (EMSP)regarding a secure Transport of E-Mails"](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03108/TR03108-1.pdf)
+- The Netherlands: [comply-or-explain list of mandatory open standard](https://www.forumstandaardisatie.nl/standaard/starttls-en-dane) and [implementation agreement](https://www.forumstandaardisatie.nl/thema/iv-meting-en-afspraken)
+- USA: [Publication on "Trustworthy Email" by NIST] (https://www.nist.gov/publications/trustworthy-email)
