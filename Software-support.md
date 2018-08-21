@@ -1,6 +1,12 @@
 ## Authoritative name server support (DANE publication)
 ### I. Supported:
-- TBD
+- BIND
+- NSD
+- Knot
+- Infoblox 
+- Google domains
+- Cloudflare?
+- ...
 
 ### II. Requested:
 - TBD
