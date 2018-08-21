@@ -1,0 +1,12 @@
+## Statitics (DANE domain count)
+- [2018-07](https://mail.sys4.de/pipermail/dane-users/2018-August/000467.html): 311,725
+- [2018-06](https://mail.sys4.de/pipermail/dane-users/2018-June/000460.html): 296,990
+- [2018-05](https://mail.sys4.de/pipermail/dane-users/2018-May/000459.html): 289,550
+- [2018-04](https://mail.sys4.de/pipermail/dane-users/2018-May/000451.html): 205,351
+- [2018-03](https://www.ietf.org/mail-archive/web/dane/current/maillist.html): 185,948 
+- [2018-02](https://mail.sys4.de/pipermail/dane-users/2018-March/000441.html): 176,970
+- [2018-01](https://mail.sys4.de/pipermail/dane-users/2018-February/000437.html): 176,941
+- [2017-12](https://mail.sys4.de/pipermail/dane-users/2018-January/000425.html): 176,079
+- [2017-11](https://mail.sys4.de/pipermail/dane-users/2017-November/000424.html): 173,857
+
+## Government policies
