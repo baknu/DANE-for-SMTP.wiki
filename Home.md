@@ -1,4 +1,4 @@
-## DANE for SMTP 
+# DANE for SMTP 
 
 Welcome to the **DANE for SMTP** wiki!
 
