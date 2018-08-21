@@ -1,4 +1,5 @@
-# I. Supported:
+# Overview of outbound DANE for SMTP support
+## I. Supported:
 
 - Postfix (since version 2.11.0, January 2014): http://www.postfix.org/TLS_README.html#client_tls_dane 
 - Halon (since version 3.4-r2, November 2015): https://halon.io/dane and https://wiki.halon.io/DANE 
@@ -11,10 +12,7 @@
 - MeTA1 (since about August 2016, with OpenSSL 1.1): http://www.meta1.org/ 
 - PowerMTA (since version 5.0): https://twitter.com/Port25Solutions/status/1029770765716123648 )
 
-
-
-
-# II. Requested:
+## II. Requested:
 
 - Cisco: Bug ID: CSCuo87918 - [ Feature Request] TLS DANE Support for Email Security Appliance, https://bst.cloudapps.cisco.com/bugsearch/bug/CSCuo87918/  
 - MS O365: https://office365.uservoice.com/forums/273493-office-365-admin/suggestions/13415532-dnssec-support-in-office-365/ and https://office365.uservoice.com/forums/289138-office-365-security-compliance/suggestions/32360299-dnssec-support-in-office-365 
