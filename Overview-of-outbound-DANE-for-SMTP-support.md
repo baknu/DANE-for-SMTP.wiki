@@ -1,4 +1,3 @@
-# Overview of outbound DANE for SMTP support
 ## I. Supported:
 
 - Postfix (since version 2.11.0, January 2014): http://www.postfix.org/TLS_README.html#client_tls_dane 
