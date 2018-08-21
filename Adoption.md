@@ -11,5 +11,5 @@
 
 ## Government policy and advice
 - Germany: ["BSI TR-03108-1:Secure E-Mail Transport, Requirements for E-Mail Service Providers (EMSP) regarding a secure Transport of E-Mails"](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03108/TR03108-1.pdf)
-- The Netherlands: [comply-or-explain list of mandatory open standard](https://www.forumstandaardisatie.nl/standaard/starttls-en-dane) and [implementation agreement](https://www.forumstandaardisatie.nl/thema/iv-meting-en-afspraken)
+- The Netherlands: [Comply-or-explain list with mandatory open standards](https://www.forumstandaardisatie.nl/standaard/starttls-en-dane) and [agreement on implementation date](https://www.forumstandaardisatie.nl/thema/iv-meting-en-afspraken)
 - USA: [Publication on "Trustworthy Email" by NIST](https://www.nist.gov/publications/trustworthy-email)
