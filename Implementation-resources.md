@@ -1,12 +1,19 @@
 ## Documentation
-- [Common mistakes](https://dane.sys4.de/common_mistakes)
-- []
+- Presentation by Viktor Dukhovni at ICANN [slides, PDF](http://imrryr.org/~viktor/ICANN61-viktor.pdf) and [audio, MP3](http://imrryr.org/~viktor/icann61-viktor.mp3)
 - [Factsheet "Secure the connections of mail servers" from Dutch NCSC](https://www.ncsc.nl/english/current-topics/factsheets/factsheet-secure-the-connections-of-mail-servers.html)
+
+## Mistakes
+- [Common mistakes](https://dane.sys4.de/common_mistakes)
+- [The DANE fail list](https://danefail.org/)
 
 ## Test tooling
 - [DANE SMTP Validator](https://dane.sys4.de/)
 - [Have DANE?](https://havedane.net)
 - [Internet.nl](https://internet.nl)
 - [MECSA](https://mecsa.jrc.ec.europa.eu,)
+
+## Mailing lists
+- [DANE users](https://mail.sys4.de/mailman/listinfo/dane-users)
+- [DANE IETF working group](https://www.ietf.org/mailman/listinfo/dane)
 
 
