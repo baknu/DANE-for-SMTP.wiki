@@ -1,4 +1,4 @@
-Welcome to the *DANE for SMTP* wiki!
+Welcome to the **DANE for SMTP** wiki!
 
 ## Main IETF RFC
 - [RFC 7672](https://tools.ietf.org/html/rfc7672) "SMTP Security via Opportunistic DNS-Based Authentication of Named Entities (DANE) Transport Layer Security (TLS)"
