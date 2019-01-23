@@ -1,1 +1,0 @@
-DANE for SMTP wiki
