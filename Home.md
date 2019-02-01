@@ -1,4 +1,4 @@
-Welcome to the wiki on **DANE-for-SMTP** for secure mail server connections!
+Welcome to the wiki on **DANE for SMTP** for secure mail server connections!
 
 ## Content
 
