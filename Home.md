@@ -4,6 +4,6 @@ Welcome to the wiki on **DANE for SMTP** for secure mail server connections!
 
 1. [DANE for SMTP](https://github.com/baknu/DANE-for-SMTP/wiki/1.-DANE-for-SMTP)
 2. [Implementation resources](https://github.com/baknu/DANE-for-SMTP/wiki/2.-Implementation-resources)
-3. [Software support](https://github.com/baknu/DANE-for-SMTP/wiki/3.-Software-support)
-4. [Adoption](https://github.com/baknu/DANE-for-SMTP/wiki/4.-Adoption)
+3. [Adoption](https://github.com/baknu/DANE-for-SMTP/wiki/3.-Adoption)
+4. [Software support](https://github.com/baknu/DANE-for-SMTP/wiki/4.-Software-support)
 5. [Community](https://github.com/baknu/DANE-for-SMTP/wiki/5.-Community)
