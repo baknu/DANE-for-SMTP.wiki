@@ -6,4 +6,4 @@ Welcome to the wiki on **DANE for SMTP** (RFC 7672) for secure mail server conne
 2. [Implementation resources](https://github.com/baknu/DANE-for-SMTP/wiki/2.-Implementation-resources)
 3. [Adoption](https://github.com/baknu/DANE-for-SMTP/wiki/3.-Adoption)
 4. [Software support](https://github.com/baknu/DANE-for-SMTP/wiki/4.-Software-support)
-5. [Community](https://github.com/baknu/DANE-for-SMTP/wiki/5.-Community)
+5. [Government policy](https://github.com/baknu/DANE-for-SMTP/wiki/5.-Government-policy)
