@@ -1,1 +1,1 @@
-Wiki on DANE for SMTP (RFC 7672)
+Wiki on DANE for SMTP (RFC 7672) for secure mail connections
